@@ -1,0 +1,247 @@
+{
+  "main": {
+    "id": "d73d03229526115b",
+    "type": "split",
+    "children": [
+      {
+        "id": "0c41431480f6975a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "433cbceedc1a2629",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Новая вкладка"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9fd98eb91b35a13f",
+    "type": "split",
+    "children": [
+      {
+        "id": "7324139cc675c6c2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "13c8c363ed30dc19",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "296a07ce93643b05",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "8a9aeef2d974915c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "49c155cc87e9afd7",
+    "type": "split",
+    "children": [
+      {
+        "id": "816f0433bc34bb9a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "94616808627ce8e8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Учеба 4 семестр/ОСИ/2 ЛАБ/lab02.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "25f87a68f5927e27",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Учеба 4 семестр/ОСИ/2 ЛАБ/lab02.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "7ed0d939b6afd184",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "00871260f8f15c7b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "41efeedcd7e60cd4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Учеба 4 семестр/ОСИ/2 ЛАБ/lab02.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          },
+          {
+            "id": "2cfb391e057ffb2f",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "2cfb391e057ffb2f",
+  "lastOpenFiles": [
+    "img/Pasted image 20261204020159.png",
+    "img/Pasted image 20261204020156.png",
+    "img/Pasted image 20261204020147.png",
+    "img/Pasted image 20261204020118.png",
+    "img/Pasted image 20261204020117.png",
+    "img/Pasted image 20261204011045.png",
+    "img/Pasted image 20261203233636.png",
+    "img/Pasted image 20261203224633.png",
+    "img/Pasted image 20261203224250.png",
+    "img/Pasted image 20261203222427.png",
+    "img/Pasted image 20261203221831.png",
+    "Учеба 5 семестр/ТРИПО/ЛАБ1/tmp/report/figure-audit",
+    "Учеба 5 семестр/ТЧМК/4 ЛАБ/Теория.md",
+    "Учеба 5 семестр/ТЧМК/4 ЛАБ/Отчет.docx",
+    "Учеба 5 семестр/ТЧМК/4 ЛАБ/pollard_checkpoint.json",
+    "Учеба 5 семестр/ТЧМК/4 ЛАБ/output.txt",
+    "Учеба 5 семестр/ТЧМК/4 ЛАБ/code.py",
+    "Учеба 5 семестр/ТЧМК/3 ЛАБ/Теория.md",
+    "Учеба 5 семестр/ТЧМК/3 ЛАБ/Отчет_ЛР3_краткий.docx",
+    "Учеба 5 семестр/ТЧМК/3 ЛАБ/Lab_raboty.docx",
+    "Учеба 5 семестр/ТЧМК/3 ЛАБ/lab3.py",
+    "Учеба 5 семестр/ТЧМК/3 ЛАБ/AGENTS.md",
+    "Учеба 5 семестр/ТЧМК/3 ЛАБ/2026_kvar20.txt",
+    "Учеба 5 семестр/ТЧМК/2 ЛАБ/Теория.md",
+    "Учеба 5 семестр/ТЧМК/2 ЛАБ/Отчет.docx",
+    "Учеба 5 семестр/ТЧМК/1 ЛАБ/Теория.md",
+    "Учеба 5 семестр/ТРИПО/ЛАБ4/от миши/Заметки.md",
+    "Учеба 5 семестр/ТРИПО/ЛАБ4/Выполнение работы.md",
+    "Учеба 5 семестр/ООП/2ЛАБ/Ход работы.md",
+    "Учеба 5 семестр/ООП/2ЛАБ/Теория.md",
+    "Учеба 5 семестр/ТРИПО/ЛАБ1/gar/Разбор лабораторной.md",
+    "Учеба 5 семестр/КРИПТА/3 ЛАБ/Теория.md",
+    "Учеба 5 семестр/КРИПТА/2 ЛАБ/Теория.md",
+    "Учеба 5 семестр/КРИПТА/3 ЛАБ/AGENTS.md",
+    "Учеба 5 семестр/ТРИПО/ЛАБ1/Доп. Задание.md",
+    "Учеба 5 семестр/ТРИПО/ЛАБ1/tmp/report/artifact.md",
+    "Учеба 5 семестр/БСИТ/2 ЛАБ/Теория.md",
+    "Учеба 5 семестр/ТРИПО/ЛАБ3/Теория.md",
+    "Учеба 5 семестр/ТРИПО/ЛАБ1/Теория.md",
+    "Учеба 5 семестр/БСИТ/1 ЛАБ/Доп.задание/Теория.md",
+    "Учеба 5 семестр/БСИТ/1 ЛАБ/Теория.md",
+    "Учеба 5 семестр/БСИТ/1 ЛАБ/Подключение.md",
+    "Учеба 4 семестр/ОСИ/2 ЛАБ/Разбор/Ход решения tcpserver.md",
+    "Учеба 5 семестр/БСИТ/Без названия.md",
+    "Учеба 4 семестр/ОСИ/2 ЛАБ/Разбор/Теория.md",
+    "Учеба 4 семестр/ОСИ/2 ЛАБ/Разбор/Ход решения tcpclient.md"
+  ]
+}
