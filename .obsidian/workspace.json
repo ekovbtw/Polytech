@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Учеба 5 семестр/ООП/2ЛАБ/Теория.md",
+                "file": "Учеба 5 семестр/ООП/1ЛАБ/Теоретическая заметка.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Теория"
+              "title": "Теоретическая заметка"
             }
           }
         ]
@@ -199,8 +199,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2cfb391e057ffb2f",
+  "active": "433cbceedc1a2629",
   "lastOpenFiles": [
+    "Учеба 5 семестр/ООП/2ЛАБ/Теория.md",
     "Учеба 5 семестр/ООП/1ЛАБ/code/mystring_dop.h",
     "Учеба 5 семестр/ООП/1ЛАБ/code/main_dop.cpp",
     "Учеба 5 семестр/ООП/1ЛАБ/code/MyString_dop.cpp",
@@ -221,11 +222,9 @@
     "Pasted image 20261204143425.png",
     "Pasted image 20261204143051.png",
     "Pasted image 20261204142700.png",
-    "Учеба 5 семестр/ООП/2ЛАБ/Теория.md",
     "Учеба 5 семестр/КРИПТА/3 ЛАБ/AGENTS.md",
     "Учеба 5 семестр/ТРИПО/ЛАБ1/tmp/report/figure-audit",
     "Учеба 5 семестр/ТЧМК/4 ЛАБ/Теория.md",
-    "Учеба 5 семестр/ТЧМК/4 ЛАБ/Отчет.docx",
     "Учеба 5 семестр/ТЧМК/3 ЛАБ/Теория.md",
     "Учеба 5 семестр/ТЧМК/3 ЛАБ/AGENTS.md",
     "Учеба 5 семестр/ТЧМК/2 ЛАБ/Теория.md",
