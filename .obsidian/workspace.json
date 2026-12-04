@@ -185,7 +185,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -201,18 +202,20 @@
   },
   "active": "433cbceedc1a2629",
   "lastOpenFiles": [
+    "img/04_wrong_letter.png",
+    "img/03_correct_letter.png",
+    "img/02_animals_category.png",
+    "img/02_animals_category 2.png",
+    "img/02_animals_category 1.png",
+    "img/01_launch.png",
+    "img/Pasted image 20261204043036.png",
+    "img/Pasted image 20261204041825.png",
+    "img/Pasted image 20261204041506.png",
+    "img/10_escape_to_menu.png",
+    "img/09_continue.png",
+    "Учеба 5 семестр/ООП/2ЛАБ/Теория.md",
     "Учеба 5 семестр/ООП/2ЛАБ/Ход работы.md",
     "Учеба 5 семестр/КРИПТА/3 ЛАБ/AGENTS.md",
-    "img/Pasted image 20261204020159.png",
-    "img/Pasted image 20261204020156.png",
-    "img/Pasted image 20261204020147.png",
-    "img/Pasted image 20261204020118.png",
-    "img/Pasted image 20261204020117.png",
-    "img/Pasted image 20261204011045.png",
-    "img/Pasted image 20261203233636.png",
-    "img/Pasted image 20261203224633.png",
-    "img/Pasted image 20261203224250.png",
-    "img/Pasted image 20261203222427.png",
     "Учеба 5 семестр/ТРИПО/ЛАБ1/tmp/report/figure-audit",
     "Учеба 5 семестр/ТЧМК/4 ЛАБ/Теория.md",
     "Учеба 5 семестр/ТЧМК/4 ЛАБ/Отчет.docx",
@@ -230,7 +233,6 @@
     "Учеба 5 семестр/ТЧМК/1 ЛАБ/Теория.md",
     "Учеба 5 семестр/ТРИПО/ЛАБ4/от миши/Заметки.md",
     "Учеба 5 семестр/ТРИПО/ЛАБ4/Выполнение работы.md",
-    "Учеба 5 семестр/ООП/2ЛАБ/Теория.md",
     "Учеба 5 семестр/ТРИПО/ЛАБ1/gar/Разбор лабораторной.md",
     "Учеба 5 семестр/КРИПТА/3 ЛАБ/Теория.md",
     "Учеба 5 семестр/КРИПТА/2 ЛАБ/Теория.md",
