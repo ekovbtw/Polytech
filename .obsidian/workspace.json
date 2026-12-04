@@ -185,8 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -200,8 +199,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "433cbceedc1a2629",
+  "active": "2cfb391e057ffb2f",
   "lastOpenFiles": [
+    "Pasted image 20261204053000.png",
     "img/04_wrong_letter.png",
     "img/03_correct_letter.png",
     "img/02_animals_category.png",
@@ -212,7 +212,6 @@
     "img/Pasted image 20261204041825.png",
     "img/Pasted image 20261204041506.png",
     "img/10_escape_to_menu.png",
-    "img/09_continue.png",
     "Учеба 5 семестр/ООП/2ЛАБ/Теория.md",
     "Учеба 5 семестр/ООП/2ЛАБ/Ход работы.md",
     "Учеба 5 семестр/КРИПТА/3 ЛАБ/AGENTS.md",
