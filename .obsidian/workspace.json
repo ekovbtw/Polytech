@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Учеба 5 семестр/ООП/1ЛАБ/Теоретическая заметка.md",
+                "file": "Учеба 5 семестр/ООП/2ЛАБ/Теория.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Теоретическая заметка"
+              "title": "Теория"
             }
           }
         ]
@@ -199,8 +199,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2cfb391e057ffb2f",
+  "active": "433cbceedc1a2629",
   "lastOpenFiles": [
+    "Учеба 5 семестр/ООП/3 ЛАБ/~WRL0004.tmp",
+    "Учеба 5 семестр/ООП/3 ЛАБ/~WRD0003.tmp",
+    "Учеба 5 семестр/ООП/3 ЛАБ/~WRD0002.tmp",
+    "Учеба 5 семестр/ООП/3 ЛАБ/Теория.md",
+    "Учеба 5 семестр/ООП/1ЛАБ/Теоретическая заметка.md",
     "Учеба 5 семестр/ООП/3 ЛАБ/code/OOP3/renders/__pycache__/__init__.cpython-314.pyc",
     "Учеба 5 семестр/ООП/3 ЛАБ/code/OOP3/renders/__pycache__/syntax_decorator.cpython-314.pyc",
     "Учеба 5 семестр/ООП/3 ЛАБ/code/OOP3/renders/__pycache__/plain_renderer.cpython-314.pyc",
@@ -209,9 +214,6 @@
     "Учеба 5 семестр/ООП/3 ЛАБ/code/OOP3/renders/__init__.py",
     "Учеба 5 семестр/ООП/3 ЛАБ/code/OOP3/renders/syntax_decorator.py",
     "Учеба 5 семестр/ООП/3 ЛАБ/code/OOP3/renders/plain_renderer.py",
-    "Учеба 5 семестр/ООП/3 ЛАБ/code/OOP3/renders/base_renderer.py",
-    "Учеба 5 семестр/ООП/3 ЛАБ/code/OOP3/renders",
-    "Учеба 5 семестр/ООП/3 ЛАБ/code/OOP3/editor_commands/__pycache__/__init__.cpython-314.pyc",
     "Pasted image 20261210175159.png",
     "Pasted image 20261210152726.png",
     "Pasted image 20261210035803.png",
@@ -244,8 +246,6 @@
     "Учеба 5 семестр/ТРИПО/ЛАБ3/Теория.md",
     "Учеба 5 семестр/ТРИПО/ЛАБ1/Теория.md",
     "Учеба 5 семестр/БСИТ/1 ЛАБ/Доп.задание/Теория.md",
-    "Учеба 5 семестр/БСИТ/1 ЛАБ/Теория.md",
-    "Учеба 5 семестр/БСИТ/1 ЛАБ/Подключение.md",
-    "Учеба 4 семестр/ОСИ/2 ЛАБ/Разбор/Ход решения tcpserver.md"
+    "Учеба 5 семестр/БСИТ/1 ЛАБ/Теория.md"
   ]
 }
